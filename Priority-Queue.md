@@ -7,7 +7,7 @@ Priority queues should be used to maintain a sorted collection of data.
 #include "priority_queue.h"
 ```
 
-It will generate some functions and a structure specific to the stored type (cf **Generated code**).
+It will generate some functions and a structure specific to the stored type (cf [**Generated code**](https://github.com/PatateDu609/libstc42/wiki/Priority-Queue/Generated-code)).
 
 ## Macro list
 

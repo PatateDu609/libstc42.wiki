@@ -1,0 +1,1 @@
+Priority queues should be used to maintain a sorted collection of data.

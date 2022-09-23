@@ -3,4 +3,4 @@ This is the Wiki of the Libstc42
 
 | File             | Wiki link |
 | ---------------- | --------- |
-| priority_queue.h | #         |
+| priority_queue.h | https://github.com/PatateDu609/libstc42/wiki/Priority-Queue         |

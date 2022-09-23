@@ -28,3 +28,7 @@ This table represents the code after the header include. In the following table,
 | `pq_**name**_free` | Function | Teardown the whole priority queue structure. |
 | `pq_**name**_push` | Function | Adds a new element to the queue.            |
 | `pq_**name**_pop`  | Function | Removes the head element from the queue.  |
+
+## Internal functions
+
+The functions that contains `internal` in their names should not be used outside of the library. They are there only to be used as internal functions.

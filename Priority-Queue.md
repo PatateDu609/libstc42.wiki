@@ -11,23 +11,23 @@ It will generate some functions and a structure specific to the stored type (cf 
 
 ## Macro list
 
-| Macro name         | Required                         | Definition                                                        |
-| ------------------ | -------------------------------- | ----------------------------------------------------------------- |
-| `STC42_PQ_T`       | Yes                              | Defines the stored type of the priority queue.                    |
-| `STC42_PQ_NAME`    | Yes if `STC42_PQ_T` is a pointer | Set the pretty name of the type. It is mandatory for pointers.    |
-| `STC42_PQ_LINKAGE` | No                               | It sets the default linkage mode (It defaults to `static inline`) |
+| Macro name             | Required                         | Definition                                                        |
+| ---------------------- | -------------------------------- | ----------------------------------------------------------------- |
+| `STC42_PQ_T`           | Yes                              | Defines the stored type of the priority queue.                    |
+| `STC42_PQ_PRETTY_NAME` | Yes if `STC42_PQ_T` is a pointer | Set the pretty name of the type. It is mandatory for pointers.    |
+| `STC42_PQ_LINKAGE`     | No                               | It sets the default linkage mode (It defaults to `static inline`) |
 
 ## Generated code
 
-This table represents the code after the header include. In the following table, `**name**` refer to the value of `STC42_PQ_NAME`.
+This table represents the code after the header include. In the following table, `**name**` refer to the value of `STC42_PQ_PRETTY_NAME`.
 
-| Name               | Type      | Use    |
-| ------------------ | --------- | ------ |
-| `pq_**name**_t`    | Structure | It contains everything used to define a priority queue, but it should **NEVER** be accessed directly. |
+| Name               | Type      | Use                                                                                                         |
+| ------------------ | --------- | ----------------------------------------------------------------------------------------------------------- |
+| `pq_**name**_t`    | Structure | It contains everything used to define a priority queue, but it should **NEVER** be accessed directly.       |
 | `pq_**name**_new`  | Function  | Generates a new priority queue, and returns a `pq_**name**_t *` which can be used with the other functions. |
-| `pq_**name**_free` | Function | Teardown the whole priority queue structure. |
-| `pq_**name**_push` | Function | Adds a new element to the queue.            |
-| `pq_**name**_pop`  | Function | Removes the head element from the queue.  |
+| `pq_**name**_free` | Function  | Teardown the whole priority queue structure.                                                                |
+| `pq_**name**_push` | Function  | Adds a new element to the queue.                                                                            |
+| `pq_**name**_pop`  | Function  | Removes the head element from the queue.                                                                    |
 
 ## Internal functions
 
